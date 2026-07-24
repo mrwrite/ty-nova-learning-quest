@@ -1,0 +1,9 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+coverage/
+.asset-staging/
+*.tsbuildinfo
+.env*
+!.env.example

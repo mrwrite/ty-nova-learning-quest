@@ -1,0 +1,76 @@
+{
+  "formatVersion": 1,
+  "purpose": "Game-ready character assets for Ty & Nova's Learning Quest",
+  "characters": {
+    "ty": {
+      "image": "ty-spritesheet.png",
+      "frameDirectory": "frames/ty",
+      "frameWidth": 384,
+      "frameHeight": 512,
+      "columns": 4,
+      "rows": 2,
+      "facing": "right",
+      "frames": {
+        "idle": 0,
+        "runContact": 1,
+        "runPassing": 2,
+        "runAirborne": 3,
+        "jumpRise": 4,
+        "fall": 5,
+        "hurt": 6,
+        "celebrate": 7
+      }
+    },
+    "nova": {
+      "image": "nova-spritesheet.png",
+      "frameDirectory": "frames/nova",
+      "frameWidth": 384,
+      "frameHeight": 512,
+      "columns": 4,
+      "rows": 2,
+      "facing": "right",
+      "frames": {
+        "idle": 0,
+        "runContact": 1,
+        "runPassing": 2,
+        "runAirborne": 3,
+        "jumpRise": 4,
+        "fall": 5,
+        "hurt": 6,
+        "celebrate": 7
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "frames": [0],
+      "frameRate": 1,
+      "repeat": -1
+    },
+    "run": {
+      "frames": [1, 2, 3, 2],
+      "frameRate": 10,
+      "repeat": -1
+    },
+    "jumpRise": {
+      "frames": [4],
+      "frameRate": 1,
+      "repeat": 0
+    },
+    "fall": {
+      "frames": [5],
+      "frameRate": 1,
+      "repeat": 0
+    },
+    "hurt": {
+      "frames": [6],
+      "frameRate": 1,
+      "repeat": 0
+    },
+    "celebrate": {
+      "frames": [7],
+      "frameRate": 1,
+      "repeat": 0
+    }
+  }
+}
